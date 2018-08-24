@@ -1,1 +1,1 @@
-1
+[Optimization](https://github.com/MrChebik/Coconut-IDE/wiki/Optimization)
