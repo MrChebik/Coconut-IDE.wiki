@@ -16,7 +16,7 @@ I decided to check out how to more effectively store the most number of `String`
 | Objects      |  53,852 |
 | Variables    |    3    |
 | Strings      |  10,701 |
-| Links (pool) | 161,556 |
+| Links (pool) | 107,704 |
 
 I'm going to store all the `public` `class` / `method` / `variable` names, their `package`, `return type`, and the `type` of the object itself.  
 At this point, the values were collected from system (`rt`), without:
