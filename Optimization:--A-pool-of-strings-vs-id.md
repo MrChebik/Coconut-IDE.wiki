@@ -2,14 +2,14 @@ I decided to check out how to more effectively store the most number of `String`
 * Trust **the row pool**
 * To implement the storage by **id**
 # Content
-* [Data](https://github.com/MrChebik/Coconut-IDE/wiki/_new#data)
-* [Results](https://github.com/MrChebik/Coconut-IDE/wiki/_new#results)
-  * [Heap memory](https://github.com/MrChebik/Coconut-IDE/wiki/_new#heap-memory)
-  * [Memory usage](https://github.com/MrChebik/Coconut-IDE/wiki/_new#memory-usage)
-* [Screenshots](https://github.com/MrChebik/Coconut-IDE/wiki/_new#screenshots)
-* [Code](https://github.com/MrChebik/Coconut-IDE/wiki/_new#code)
-  * [Row Pool](https://github.com/MrChebik/Coconut-IDE/wiki/_new#row-pool)
-  * [Id](https://github.com/MrChebik/Coconut-IDE/wiki/_new#id)
+* [Data](https://github.com/MrChebik/Coconut-IDE/wiki/Optimization:--A-pool-of-strings-vs-id#data)
+* [Results](https://github.com/MrChebik/Coconut-IDE/wiki/Optimization:--A-pool-of-strings-vs-id#results)
+  * [Heap memory](https://github.com/MrChebik/Coconut-IDE/wiki/Optimization:--A-pool-of-strings-vs-id#heap-memory)
+  * [Memory usage](https://github.com/MrChebik/Coconut-IDE/wiki/Optimization:--A-pool-of-strings-vs-id#memory-usage)
+* [Screenshots](https://github.com/MrChebik/Coconut-IDE/wiki/Optimization:--A-pool-of-strings-vs-id#screenshots)
+* [Code](https://github.com/MrChebik/Coconut-IDE/wiki/Optimization:--A-pool-of-strings-vs-id#code)
+  * [Row Pool](https://github.com/MrChebik/Coconut-IDE/wiki/Optimization:--A-pool-of-strings-vs-id#row-pool)
+  * [Id](https://github.com/MrChebik/Coconut-IDE/wiki/Optimization:--A-pool-of-strings-vs-id#id)
 # Data
 | Type         |  Value  |
 |--------------|:-------:|
